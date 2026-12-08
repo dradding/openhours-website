@@ -70,6 +70,12 @@ h3 { font-size: 1.125rem; font-weight: 500; line-height: 1.4; margin: 14px 0 8px
 .how p { font-size: .9375rem; margin: 0; }
 footer { padding-top: 42px; text-align: center; }
 .support { display: inline-block; margin: 0; }
+.pricing { margin: 0 0 16px; font-size: .9375rem; }
+main.document { max-width: 760px; justify-content: flex-start; }
+.document h1 { font-size: clamp(2rem, 6vw, 3rem); }
+.document h2 { margin: 24px 0 0; max-width: none; font-size: 1.35rem; }
+.document p { margin: 14px 0 20px; }
+.document a { color: #a9ceff; text-underline-offset: 4px; }
 @media (max-width: 700px) {
   main { padding: 40px 24px 28px; }
   .hero { grid-template-columns: 1fr; gap: 36px; }
